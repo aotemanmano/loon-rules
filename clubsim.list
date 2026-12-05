@@ -44,8 +44,6 @@ DOMAIN-SUFFIX, firebase.google.com
 
 # KYC (身份认证)
 
-DOMAIN-SUFFIX, jumio.com
-DOMAIN-SUFFIX, sumsub.com
 
 # Part 4: Keyword Fallbacks (关键词兜底)
 

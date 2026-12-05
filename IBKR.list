@@ -55,13 +55,9 @@ DOMAIN-SUFFIX, s3.amazonaws.com
 
 # Captcha (登录和操作验证码)
 
-DOMAIN-SUFFIX, hcaptcha.com
-DOMAIN, www.recaptcha.net
 
 # KYC (身份认证)
 
-DOMAIN-SUFFIX, jumio.com
-DOMAIN-SUFFIX, sumsub.com
 
 # Support & Analytics (客服及应用分析)
 

@@ -82,7 +82,6 @@ DOMAIN-SUFFIX, unionpay.com
 
 # Security (验证码)
 
-DOMAIN-SUFFIX, geetest.com
 
 # Part 5: Keyword Fallbacks (关键词兜底)
 

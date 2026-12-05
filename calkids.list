@@ -49,7 +49,6 @@ DOMAIN-SUFFIX, treasurer.ca.gov
 
 # Security & Captcha (安全与验证码)
 
-DOMAIN-SUFFIX, recaptcha.net
 
 # SSO / Login (单点登录)
 

@@ -1,0 +1,22 @@
+# NAME: KYC
+# DESCRIPTION: Shared KYC and captcha domains for Loon
+# DEFAULT: 白月光-US (country-stable, avoids cross-country jumps)
+# UPDATED: 2025-12-05
+#
+# Keep this list before app-specific lists in [Remote Rule].
+# Geetest stays DIRECT because domestic bank apps and 12123 use it.
+
+[Rule]
+
+# =======================================================
+# KYC / identity verification
+# =======================================================
+DOMAIN-SUFFIX,jumio.com,白月光-US
+DOMAIN-SUFFIX,sumsub.com,白月光-US
+
+# =======================================================
+# Captcha
+# =======================================================
+DOMAIN-SUFFIX,hcaptcha.com,白月光-US
+DOMAIN-SUFFIX,recaptcha.net,白月光-US
+DOMAIN-SUFFIX,geetest.com,DIRECT

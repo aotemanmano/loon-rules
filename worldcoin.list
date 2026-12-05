@@ -73,8 +73,6 @@ DOMAIN-SUFFIX, sentry.io
 
 # Captcha (验证码)
 
-DOMAIN-SUFFIX, hcaptcha.com
-DOMAIN, www.recaptcha.net
 
 # Part 5: Keyword Fallbacks
 

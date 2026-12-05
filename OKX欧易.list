@@ -45,12 +45,8 @@ DOMAIN-SUFFIX, okx-cdn.com
 # Required for app functionality (Captcha, KYC, Analytics).
 # -------------------------------------------------------------
 # Captcha (验证码)
-DOMAIN-SUFFIX, hcaptcha.com
-DOMAIN, www.recaptcha.net
 
 # KYC (身份认证)
-DOMAIN-SUFFIX, jumio.com
-DOMAIN-SUFFIX, sumsub.com
 
 # Analytics & Error Tracking (应用分析与错误追踪)
 DOMAIN-SUFFIX, datadoghq.com

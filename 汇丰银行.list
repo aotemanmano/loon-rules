@@ -57,7 +57,6 @@ DOMAIN-SUFFIX, unionpay.com
 
 # Security (安全 - 验证码)
 
-DOMAIN-SUFFIX, geetest.com
 
 # \=============================================================
 
@@ -95,8 +94,6 @@ DOMAIN-SUFFIX, sentry.io
 
 # KYC (身份认证)
 
-DOMAIN-SUFFIX, jumio.com
-DOMAIN-SUFFIX, sumsub.com
 
 # US Bank Linking (Plaid)
 

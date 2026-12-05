@@ -73,7 +73,6 @@ DOMAIN-SUFFIX, igexin.com
 DOMAIN-SUFFIX, amap.com
 DOMAIN-SUFFIX, 95516.com
 DOMAIN-SUFFIX, unionpay.com
-DOMAIN-SUFFIX, geetest.com
 
 # \=============================================================
 
@@ -112,8 +111,6 @@ DOMAIN-SUFFIX, boc-pt.com
 
 DOMAIN-SUFFIX, datadoghq.com
 DOMAIN-SUFFIX, sentry.io
-DOMAIN-SUFFIX, jumio.com
-DOMAIN-SUFFIX, sumsub.com
 
 # \=============================================================
 

@@ -42,14 +42,9 @@ DOMAIN-SUFFIX, bybit.com.cdn.cloudflare.net
 
 # Captcha (hCaptcha, reCAPTCHA, Geetest)
 
-DOMAIN-SUFFIX, hcaptcha.com
-DOMAIN-SUFFIX, recaptcha.net
-DOMAIN-SUFFIX, geetest.com
 
 # KYC (Jumio, Sumsub - for identity verification)
 
-DOMAIN-SUFFIX, jumio.com
-DOMAIN-SUFFIX, sumsub.com
 
 # Part 4: Other Dependencies (Monitoring & Support)
 

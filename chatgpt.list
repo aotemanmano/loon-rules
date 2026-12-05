@@ -49,7 +49,6 @@ DOMAIN-SUFFIX, funcaptcha.com
 
 # Google Captcha (备用验证码)
 
-DOMAIN-SUFFIX, recaptcha.net
 
 # Part 4: Authentication (Login)
 
