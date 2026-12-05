@@ -35,7 +35,6 @@ DOMAIN-SUFFIX, pccw.com
 
 # Push Notifications (Google)
 
-DOMAIN-SUFFIX, fcm.googleapis.com
 
 # Analytics & Crash Reporting
 

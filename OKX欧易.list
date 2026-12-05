@@ -46,7 +46,6 @@ DOMAIN-SUFFIX, okx-cdn.com
 # -------------------------------------------------------------
 # Captcha (验证码)
 DOMAIN-SUFFIX, hcaptcha.com
-DOMAIN, www.google.com
 DOMAIN, www.recaptcha.net
 
 # KYC (身份认证)

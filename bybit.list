@@ -43,7 +43,6 @@ DOMAIN-SUFFIX, bybit.com.cdn.cloudflare.net
 # Captcha (hCaptcha, reCAPTCHA, Geetest)
 
 DOMAIN-SUFFIX, hcaptcha.com
-DOMAIN, www.google.com
 DOMAIN-SUFFIX, recaptcha.net
 DOMAIN-SUFFIX, geetest.com
 
@@ -65,7 +64,6 @@ DOMAIN-SUFFIX, sentry.io
 
 # Push Notifications
 
-DOMAIN-SUFFIX, fcm.googleapis.com
 
 # Support Chat
 

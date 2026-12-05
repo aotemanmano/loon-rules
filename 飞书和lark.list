@@ -55,7 +55,6 @@ DOMAIN-SUFFIX, byteoversea.com
 
 # (推送服务: Lark 依赖 Google, 飞书依赖国内推送)
 
-DOMAIN-SUFFIX, fcm.googleapis.com
 DOMAIN-SUFFIX, getui.com
 DOMAIN-SUFFIX, igexin.com
 DOMAIN-SUFFIX, jpush.cn

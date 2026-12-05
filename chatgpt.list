@@ -50,7 +50,6 @@ DOMAIN-SUFFIX, funcaptcha.com
 # Google Captcha (备用验证码)
 
 DOMAIN-SUFFIX, recaptcha.net
-DOMAIN, www.google.com
 
 # Part 4: Authentication (Login)
 
@@ -97,7 +96,6 @@ DOMAIN-SUFFIX, zendesk.com
 
 # Push Notifications (App 推送)
 
-DOMAIN-SUFFIX, fcm.googleapis.com
 
 # Part 7: Keyword Fallbacks (关键词兜底)
 

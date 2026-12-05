@@ -87,7 +87,6 @@ DOMAIN-SUFFIX, us.hsbc.com
 
 # Push (Google Push)
 
-DOMAIN-SUFFIX, fcm.googleapis.com
 
 # Analytics & Crash (Datadog / Sentry)
 

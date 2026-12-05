@@ -43,17 +43,12 @@ DOMAIN-SUFFIX, treasurer.ca.gov
 
 # Analytics (统计分析)
 
-DOMAIN-SUFFIX, google-analytics.com
-DOMAIN-SUFFIX, googletagmanager.com
 
 # CDN & Fonts (字体及CDN)
 
-DOMAIN-SUFFIX, fonts.googleapis.com
-DOMAIN-SUFFIX, fonts.gstatic.com
 
 # Security & Captcha (安全与验证码)
 
-DOMAIN, www.google.com
 DOMAIN-SUFFIX, recaptcha.net
 
 # SSO / Login (单点登录)
