@@ -1,6 +1,6 @@
 # NAME: GitHub
 # DESCRIPTION: Keep all GitHub web/API/asset domains on one stable policy
-# DEFAULT: 白月光-AU
+# DEFAULT: 白月光-US
 # UPDATED: 2026-12-06
 #
 # Why: GitHub loads github.com, api.github.com, githubassets.com,
@@ -8,19 +8,18 @@
 # separately. If they match different lists, the login page can jump
 # between countries/nodes. This list pins all of them to one policy.
 #
-# 白月光-AU is a single-node group, so it will not auto-switch nodes.
-# If you prefer US, replace 白月光-AU with 白月光-US, but that group is
-# a url-test group and may still switch between US nodes.
+# 白月光-US is the user-selected stable US route. It is a url-test group;
+# if node switching is still visible, pin a single US node in Loon.
 
 [Rule]
 
-DOMAIN-SUFFIX,github.com,白月光-AU
-DOMAIN-SUFFIX,githubusercontent.com,白月光-AU
-DOMAIN-SUFFIX,githubassets.com,白月光-AU
-DOMAIN-SUFFIX,github.io,白月光-AU
-DOMAIN-SUFFIX,github.dev,白月光-AU
-DOMAIN-SUFFIX,githubpreview.dev,白月光-AU
-DOMAIN-SUFFIX,github.blog,白月光-AU
-DOMAIN-SUFFIX,githubstatus.com,白月光-AU
-DOMAIN-SUFFIX,githubapp.com,白月光-AU
-DOMAIN-SUFFIX,ghcr.io,白月光-AU
+DOMAIN-SUFFIX,github.com,白月光-US
+DOMAIN-SUFFIX,githubusercontent.com,白月光-US
+DOMAIN-SUFFIX,githubassets.com,白月光-US
+DOMAIN-SUFFIX,github.io,白月光-US
+DOMAIN-SUFFIX,github.dev,白月光-US
+DOMAIN-SUFFIX,githubpreview.dev,白月光-US
+DOMAIN-SUFFIX,github.blog,白月光-US
+DOMAIN-SUFFIX,githubstatus.com,白月光-US
+DOMAIN-SUFFIX,githubapp.com,白月光-US
+DOMAIN-SUFFIX,ghcr.io,白月光-US

@@ -8,25 +8,25 @@
 
 
 # =======================================================
-# Part 2: Talkatone 功能性规则 (策略: 国外Proxy)
+# Part 2: Talkatone 功能性规则 (策略: 白月光-US)
 # 保证App正常通话、收发消息等
 # =======================================================
 # --- 核心服务 ---
-DOMAIN-SUFFIX, talkatone.com, 国外Proxy
-DOMAIN-SUFFIX, tktn.be, 国外Proxy
-DOMAIN-SUFFIX, tktn.at, 国外Proxy
-DOMAIN-SUFFIX, ouala.com, 国外Proxy
-DOMAIN-SUFFIX, ooma.com, 国外Proxy
+DOMAIN-SUFFIX, talkatone.com, 白月光-US
+DOMAIN-SUFFIX, tktn.be, 白月光-US
+DOMAIN-SUFFIX, tktn.at, 白月光-US
+DOMAIN-SUFFIX, ouala.com, 白月光-US
+DOMAIN-SUFFIX, ooma.com, 白月光-US
 
 # --- 必要依赖 ---
-DOMAIN-SUFFIX, mtalk.google.com, 国外Proxy
-DOMAIN-KEYWORD, firebase, 国外Proxy
-DOMAIN-SUFFIX, amazonaws.com, 国外Proxy
-DOMAIN-SUFFIX, ip-api.com, 国外Proxy
-DOMAIN-SUFFIX, cohere.com, 国外Proxy
+DOMAIN-SUFFIX, mtalk.google.com, 白月光-US
+DOMAIN-KEYWORD, firebase, 白月光-US
+DOMAIN-SUFFIX, amazonaws.com, 白月光-US
+DOMAIN-SUFFIX, ip-api.com, 白月光-US
+DOMAIN-SUFFIX, cohere.com, 白月光-US
 
 # --- IP-CIDR 规则 ---
-IP-CIDR, 50.117.27.0/24, 国外Proxy
-IP-CIDR, 69.46.75.0/24, 国外Proxy
-IP-CIDR, 205.164.56.0/24, 国外Proxy
-IP-CIDR, 63.251.124.0/24, 国外Proxy
+IP-CIDR, 50.117.27.0/24, 白月光-US
+IP-CIDR, 69.46.75.0/24, 白月光-US
+IP-CIDR, 205.164.56.0/24, 白月光-US
+IP-CIDR, 63.251.124.0/24, 白月光-US
