@@ -1,0 +1,26 @@
+# NAME: GitHub
+# DESCRIPTION: Keep all GitHub web/API/asset domains on one stable policy
+# DEFAULT: 白月光-AU
+# UPDATED: 2026-12-06
+#
+# Why: GitHub loads github.com, api.github.com, githubassets.com,
+# raw.githubusercontent.com, avatars.githubusercontent.com and ghcr.io
+# separately. If they match different lists, the login page can jump
+# between countries/nodes. This list pins all of them to one policy.
+#
+# 白月光-AU is a single-node group, so it will not auto-switch nodes.
+# If you prefer US, replace 白月光-AU with 白月光-US, but that group is
+# a url-test group and may still switch between US nodes.
+
+[Rule]
+
+DOMAIN-SUFFIX,github.com,白月光-AU
+DOMAIN-SUFFIX,githubusercontent.com,白月光-AU
+DOMAIN-SUFFIX,githubassets.com,白月光-AU
+DOMAIN-SUFFIX,github.io,白月光-AU
+DOMAIN-SUFFIX,github.dev,白月光-AU
+DOMAIN-SUFFIX,githubpreview.dev,白月光-AU
+DOMAIN-SUFFIX,github.blog,白月光-AU
+DOMAIN-SUFFIX,githubstatus.com,白月光-AU
+DOMAIN-SUFFIX,githubapp.com,白月光-AU
+DOMAIN-SUFFIX,ghcr.io,白月光-AU

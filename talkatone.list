@@ -8,25 +8,25 @@
 
 
 # =======================================================
-# Part 2: Talkatone 功能性规则 (策略: Talkatone)
+# Part 2: Talkatone 功能性规则 (策略: 国外Proxy)
 # 保证App正常通话、收发消息等
 # =======================================================
 # --- 核心服务 ---
-DOMAIN-SUFFIX, talkatone.com, Talkatone
-DOMAIN-SUFFIX, tktn.be, Talkatone
-DOMAIN-SUFFIX, tktn.at, Talkatone
-DOMAIN-SUFFIX, ouala.com, Talkatone
-DOMAIN-SUFFIX, ooma.com, Talkatone
+DOMAIN-SUFFIX, talkatone.com, 国外Proxy
+DOMAIN-SUFFIX, tktn.be, 国外Proxy
+DOMAIN-SUFFIX, tktn.at, 国外Proxy
+DOMAIN-SUFFIX, ouala.com, 国外Proxy
+DOMAIN-SUFFIX, ooma.com, 国外Proxy
 
 # --- 必要依赖 ---
-DOMAIN-SUFFIX, mtalk.google.com, Talkatone
-DOMAIN-KEYWORD, firebase, Talkatone
-DOMAIN-SUFFIX, amazonaws.com, Talkatone
-DOMAIN-SUFFIX, ip-api.com, Talkatone
-DOMAIN-SUFFIX, cohere.com, Talkatone
+DOMAIN-SUFFIX, mtalk.google.com, 国外Proxy
+DOMAIN-KEYWORD, firebase, 国外Proxy
+DOMAIN-SUFFIX, amazonaws.com, 国外Proxy
+DOMAIN-SUFFIX, ip-api.com, 国外Proxy
+DOMAIN-SUFFIX, cohere.com, 国外Proxy
 
 # --- IP-CIDR 规则 ---
-IP-CIDR, 50.117.27.0/24, Talkatone
-IP-CIDR, 69.46.75.0/24, Talkatone
-IP-CIDR, 205.164.56.0/24, Talkatone
-IP-CIDR, 63.251.124.0/24, Talkatone
+IP-CIDR, 50.117.27.0/24, 国外Proxy
+IP-CIDR, 69.46.75.0/24, 国外Proxy
+IP-CIDR, 205.164.56.0/24, 国外Proxy
+IP-CIDR, 63.251.124.0/24, 国外Proxy
